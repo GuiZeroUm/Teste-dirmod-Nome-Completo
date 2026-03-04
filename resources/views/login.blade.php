@@ -220,28 +220,6 @@
             limparEndereco();
         }
     });
-
-    const loginCpf = document.getElementById('login_cpf');
-    if (loginCpf) {
-        loginCpf.addEventListener('input', function () {
-            let v = apenasDigitos(this.value);
-            if (v.length > 11) v = v.slice(0, 11);
-            this.value = v.replace(/(\d{3})(\d{3})(\d{3})(\d{0,2})/, function (_, a, b, c, d) {
-                return (a + (b ? '.' + b : '') + (c ? '.' + c : '') + (d ? '-' + d : ''));
-            });
-        });
-    }
-
-    const cadastroCpf = document.getElementById('cpf');
-    if (cadastroCpf) {
-        cadastroCpf.addEventListener('input', function () {
-            let v = apenasDigitos(this.value);
-            if (v.length > 11) v = v.slice(0, 11);
-            this.value = v.replace(/(\d{3})(\d{3})(\d{3})(\d{0,2})/, function (_, a, b, c, d) {
-                return (a + (b ? '.' + b : '') + (c ? '.' + c : '') + (d ? '-' + d : ''));
-            });
-        });
-    }
 })();
 </script>
 @endpush
