@@ -30,7 +30,3 @@ Impedir formatos inválidos e campos obrigatórios vazios.
 Laravel PHP
 Postgres
 JavaScript
-
-6) Para enviar link o git do projeto
-Enviar para o e-mail: modernizacao.ac@gmail.com
-Envie com o título: Teste-dirmod-Nome-Completo
